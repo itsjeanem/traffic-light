@@ -34,3 +34,6 @@ This project creates a realistic traffic light sequence that mimics real-world t
 1. Connect the **anode** (long leg) of each LED to its corresponding Arduino digital pin
 2. Connect the **cathode** (short leg) of each LED to a 220Ω resistor
 3. Connect the other end of each resistor to **GND** (ground)
+
+
+<img width="1072" height="591" alt="image" src="https://github.com/user-attachments/assets/f09c5240-7237-460f-a5bd-c4f767d777f5" />
